@@ -23,6 +23,11 @@ The workflow expects:
 - Astro source files in the `src/` directory
 - Node.js dependencies managed via npm
 
+### PR Preview
+
+PR previews are published at:
+`https://danmarshall.github.io/test-actions/pr-preview/pr-{PR_NUMBER}`
+
 ### Setup
 
 1. **Add Astro Project Files**: Ensure your repository contains the Astro project structure (see Prerequisites above)
